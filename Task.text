@@ -1,0 +1,55 @@
+You are working as a Data Analyst for a health insurance company.
+The company provides insurance policies to thousands of customers every year. Recently, management observed that insurance claim costs are increasing, but they are not sure which customer factors are driving the cost the most.
+🎯 Business Goal
+The company wants to:
+Identify the key factors that increase medical insurance charges
+so they can:
+Design risk-based premium plans
+Reduce losses caused by high-risk customers
+Create fair pricing strategies for customers
+Your task is to use Multiple Linear Regression to support this decision.
+📁 Dataset Reality (Messy Data)
+The dataset contains real-world problems:
+Some important columns are categorical (not numeric)
+Certain customer attributes are text-based
+One column represents geographical regions
+Numerical features have very different value ranges
+Some variables may be strongly related to each other
+The data cannot be used directly for regression.
+🧩 Assignment Tasks
+✅ Task 1 — Business Understanding
+Identify:
+The target variable (company’s financial concern)
+The input variables related to customer risk
+Explain how your regression model helps the company control rising costs, not just predict them.
+✅ Task 2 — Data Inspection
+Explore the dataset and:
+Separate numeric and categorical columns
+Identify columns that are not directly usable in regression
+Report any data quality issues you observe.
+✅ Task 3 — Data Cleaning & Encoding
+Convert categorical variables into numeric form.
+Decide how to handle:
+Region information
+Binary attributes like lifestyle indicators
+Justify each transformation from a business and modeling perspective.
+✅ Task 4 — Feature Scaling & Comparability
+Observe differences in value ranges among numeric features.
+Explain why scaling is important when comparing regression coefficients.
+Prepare the data so the effect of each variable can be fairly interpreted.
+⚠️ Task 5 — The Hidden Trap (Multicollinearity)
+Analyze relationships between independent variables.
+Identify any highly correlated features (example: age, BMI, and lifestyle habits).
+Explain:
+Why multicollinearity is a problem in Multiple Linear Regression
+How it can confuse business decision-making
+Take appropriate steps to fix the issue.
+✅ Task 6 — Build the Multiple Linear Regression Model
+Build a Multiple Linear Regression model using the prepared dataset.
+Ensure the model is:
+Interpretable
+Stable
+Suitable for explaining customer cost behavior
+✅ Task 7 — Model Evaluation
+Evaluate model performance using appropriate regression metrics.
+Comment on whether the model is reliable enough to support pricing decisions.
